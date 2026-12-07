@@ -1,0 +1,21 @@
+[project]
+name = "orbit-crm"
+version = "0.1.0"
+description = "A Django-based CRM with Google Contacts integration and time-series analytics."
+readme = "README.md"
+authors = [
+    { name = "Davi P. Oliveira", email = "dpo.dev11@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "django>=5.2,<6.0",
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pip>=26.3",
+]
+
+[tool.uv]
+package = false

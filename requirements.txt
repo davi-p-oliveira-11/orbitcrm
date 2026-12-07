@@ -1,0 +1,5 @@
+asgiref==3.13.0
+Django==5.2.20
+# Editable Git install with no remote (orbit-crm==0.1.0)
+-e /home/davidwaldstein11/Projects/black2027/orbit-crm
+sqlparse==0.6.1
